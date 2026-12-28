@@ -1,2 +1,2 @@
-# CuoNote-releases
-Downloads and automatic updates for CuoNote Desktop (Windows).
+# Step Aluong-releases
+Downloads and automatic updates for Step Aluong Desktop (Windows).
